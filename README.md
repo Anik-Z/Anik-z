@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 CS undergrad at AIUB, graduating 2026<br>🚀 Building under the brand NexoFlow — automation tools & trading systems<br>💻 Full-stack + ML enthusiast, from school management systems to CNN-LSTM research<br>🌱 Currently exploring LLM security research and remote SWE roles
+🎓 CS undergrad at AIUB, graduating jan,2027<br>💻 Full-stack + ML enthusiast, from school management systems to CNN-LSTM research<br>🌱 Currently exploring LLM security research, remote SWE roles and Internship
 
 
 ## 🌐 Socials:
